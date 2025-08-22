@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Detailing Center</title>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@400;700&family=Russo+One&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --rojo: #e10600;
+      --negro: #0d0d0d;
+      --blanco: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: var(--negro);
+      color: var(--blanco);
+      line-height: 1.6;
+    }
+
+    header {
+      background: url('https://cdn.pixabay.com/photo/2016/11/29/04/17/audi-1867431_1280.jpg') no-repeat center center/cover;
+      color: var(--blanco);
+      text-align: center;
+      padding: 100px 20px;
+      clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%);
+      position: relative;
+    }
+
+    header::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      z-index: 1;
+    }
+
+    .logo-container {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 25px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .logo {
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid var(--rojo);
+      box-shadow: 0 0 40px rgba(225,6,0,0.8);
+      background-color: #1a1a1a;
+    }
+
+    header h1 {
+      font-family: 'Anton', sans-serif;
+      font-size: 5em;
+      letter-spacing: 3px;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+      text-shadow: 0px 0px 15px rgba(225,6,0,0.8);
+      position: relative;
+      z-index: 2;
+    }
+
+    header p {
+      font-size: 2em;
+      font-style: italic;
+      color: var(--blanco);
+      text-shadow: 0px 0px 12px rgba(225,6,0,0.8);
+      font-weight: bold;
+      position: relative;
+      z-index: 2;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 3em;
+      color: var(--rojo);
+      margin-bottom: 30px;
+      font-family: 'Anton', sans-serif;
+      text-transform: uppercase;
+      text-shadow: 0 0 10px rgba(225,6,0,0.6);
+    }
+
+    h3 {
+      font-size: 2.2em;
+      margin-top: 40px;
+      color: var(--blanco);
+      border-bottom: 3px solid var(--rojo);
+      padding-bottom: 10px;
+      font-family: 'Anton', sans-serif;
+      text-transform: uppercase;
+    }
+
+    .service {
+      background-color: #1a1a1a;
+      border-left: 8px solid var(--rojo);
+      border-radius: 10px;
+      padding: 25px;
+      margin: 25px 0;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .service-content {
+      flex: 1;
+    }
+
+    .service h4 {
+      font-size: 1.8em;
+      color: var(--rojo);
+      font-family: 'Anton', sans-serif;
+    }
+
+    .service ul {
+      padding-left: 20px;
+    }
+
+    .service ul li {
+      margin-bottom: 8px;
+      font-size: 1.1em;
+    }
+
+    .price {
+      font-family: 'Russo One', sans-serif;
+      font-size: 2em;
+      color: var(--rojo);
+      text-shadow: 0 0 12px rgba(225,6,0,0.7);
+      margin-left: 20px;
+      white-space: nowrap;
+    }
+
+    footer {
+      background-color: var(--negro);
+      color: var(--blanco);
+      text-align: center;
+      padding: 40px 20px;
+      margin-top: 60px;
+      border-top: 3px solid var(--rojo);
+      font-size: 1.2em;
+    }
+
+    footer a {
+      color: var(--rojo);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .logo {
+        width: 200px;
+        height: 200px;
+      }
+
+      header h1 {
+        font-size: 3.2em;
+      }
+
+      header p {
+        font-size: 1.4em;
+      }
+
+      h2 {
+        font-size: 2em;
+      }
+
+      h3 {
+        font-size: 1.5em;
+      }
+
+      .price {
+        font-size: 1.5em;
+      }
+
+      .service {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .price {
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-container">
+      <img src="WhatsApp Image 2025-08-21 at 8.15.13 PM.jpeg" alt="Logo Detailing Center" class="logo">
+    </div>
+    <h1>Detailing Center</h1>
+    <p>"Donde tu nave queda más guapa que tú"</p>
+  </header>
+
+  <div class="container">
+    <h2>Servicios</h2>
+
+    <h3>Autos</h3>
+
+    <div class="service">
+      <div class="service-content">
+        <h4>1. Lavado Expréss</h4>
+        <ul>
+          <li>Lavado sencillo de exterior (pintura y plásticos)</li>
+          <li>Aplicación de detallador exteriores (pintura y plásticos)</li>
+          <li>Limpieza de ventanas y vidrios</li>
+          <li>Lavado sencillo de rines y llantas</li>
+          <li>Sellador para rines</li>
+          <li>Abrillantado de llantas</li>
+        </ul>
+      </div>
+      <div class="price">$99</div>
+    </div>
+
+    <div class="service">
+      <div class="service-content">
+        <h4>2. Lavado Básico</h4>
+        <ul>
+          <li>Lavado detallado de exterior (pintura y plásticos)</li>
+          <li>Aplicación de detallador exteriores (pintura y plásticos)</li>
+          <li>Limpieza de ventanas y vidrios</li>
+          <li>Lavado detallado de rines, llantas y salpicaderas</li>
+          <li>Sellador para rines</li>
+          <li>Abrillantado de llantas</li>
+          <li>Aspirado de interiores (alfombras y asientos)</li>
+          <li>Aspirado de la cajuela</li>
+          <li>Limpieza sencilla de interiores (tablero, puertas y plásticos interiores)</li>
+        </ul>
+      </div>
+      <div class="price">$199</div>
+    </div>
+
+    <div class="service">
+      <div class="service-content">
+        <h4>3. Lavado Completo</h4>
+        <ul>
+          <li>Lavado detallado de exterior (pintura y plásticos)</li>
+          <li>Aplicación de detallador exteriores (pintura y plásticos)</li>
+          <li>Limpieza de ventanas y vidrios</li>
+          <li>Lavado detallado de rines, llantas y salpicaderas</li>
+          <li>Sellador para rines</li>
+          <li>Abrillantado de llantas</li>
+          <li>Aspirado de interiores (alfombras y asientos)</li>
+          <li>Aspirado de la cajuela</li>
+          <li>Limpieza profunda de interiores con APC</li>
+          <li>Aplicación de detallador para interiores</li>
+        </ul>
+      </div>
+      <div class="price">$299</div>
+    </div>
+
+    <div class="service">
+      <div class="service-content">
+        <h4>4. Lavado Premium</h4>
+        <ul>
+          <li>Incluye todos los servicios del Lavado Completo</li>
+          <li>Lavado profundo de interiores (tapicería, alfombras y asientos)</li>
+          <li>Aplicación de detallador en tapicería, alfombra y asientos</li>
+          <li>Lavado profundo de la cajuela</li>
+        </ul>
+      </div>
+      <div class="price">$599</div>
+    </div>
+
+    <h3>Motocicletas</h3>
+
+    <div class="service">
+      <div class="service-content">
+        <h4>1. Lavado Sencillo</h4>
+        <ul>
+          <li>Lavado de plásticos y pinturas</li>
+          <li>Aplicación de detallador</li>
+          <li>Lavado de rines</li>
+          <li>Sellador para rines</li>
+          <li>Abrillantado de llantas</li>
+        </ul>
+      </div>
+      <div class="price">$79</div>
+    </div>
+
+    <div class="service">
+      <div class="service-content">
+        <h4>2. Lavado Básico</h4>
+        <ul>
+          <li>Incluye Lavado Sencillo</li>
+          <li>Lavado detallado de rines</li>
+          <li>Lavado y lubricación de cadena</li>
+          <li>Detallado de motor</li>
+        </ul>
+      </div>
+      <div class="price">$119</div>
+    </div>
+
+    <div class="service">
+      <div class="service-content">
+        <h4>3. Lavado Completo</h4>
+        <ul>
+          <li>Incluye Lavado Básico</li>
+          <li>Lavado profundo del piñón interno</li>
+          <li>Retirado y lavado de tapas laterales y pechera</li>
+          <li>Lavado y detallado del motor</li>
+        </ul>
+      </div>
+      <div class="price">$209</div>
+    </div>
+  </div>
+
+  <footer>
+    <p>📍 Visítanos o agenda tu cita por WhatsApp</p>
+    <p>
+      Instagram: 
+      <a href="https://www.instagram.com/detailing_.center00" target="_blank">
+        @detailing_.center00
+      </a>
+    </p>
+    <p>
+      WhatsApp: 
+      <a href="https://wa.me/521234567890" target="_blank">
+        Chatea con nosotros
+      </a>
+    </p>
+    <p>&copy; 2025 Detailing Center. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
